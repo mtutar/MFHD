@@ -34,6 +34,8 @@ The distribution graph of the MFHD dataset by gender, education level, and age g
 
 MFHD dataset consists of Latin letters that exist in the Turkish alphabet. The dataset consists of image sets classified in 3 different types (lowercase, uppercase, and digit) and 1 feature file. These classifications are stated below and these names were used in the experiments conducted in the article.
 
+MFHD file structure consists of 4 parts. The first part contains MFHD-Feature.csv, the second part contains the MFHD-L cluster, the third part contains the MFHD-U cluster, and the fourth part contains the MFHD-D cluster.
+
 MFHD-L (MFHD-Lower Case): It contains lowercase letters found in the MFHD dataset where the lowercase letters range from 'a' to 'z' in the Turkish alphabet. Numbers from 1 to 29 are matched with the 29 lowercase letters in the order it corresponds to the Turkish alphabet. For example; The letter a is labeled '1' and the letter z is labeled '29'.
 
 MFHD-U (MFHD-Upper Case): It contains uppercase letters found in the MFHD dataset where the uppercase letters range from 'A' to 'Z' in the Turkish alphabet. Numbers from 1 to 29 are matched with the 29 uppercase letters in the order that it corresponds to the Turkish alphabet. For example; The letter A is labeled '1' and the letter Z is labeled '29'.
