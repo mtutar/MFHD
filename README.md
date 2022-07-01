@@ -25,3 +25,5 @@ Education: It consists of the primary, middle, high school, and college informat
 Hobby: It consists of books, TV, internet, games, sports, music, pictures, and travel information. It expresses the hobby information of the participant who filled out the form. The Distribution of the participants according to the hobby information is as the following: 5268 books, 1893 TV, 4804 Internet, 1945 games, 2285 sports, 2179 music, 766 paintings, and 860 travels.
 
 Age information in our dataset was collected in 4 groups (between 5-11, 12-19, 20-30 and 31-65), taking into account the developmental stages of the individual. According to the age group of the participants; 6448 people are in the age range of 5-11, 9245 people are in the age range of 12-19, 3748 people are in the age range of 20-30 and 559 people are between 31-65. The distribution graph of the MFHD dataset by gender, education level, and age group is shown in below.
+
+![mfhd-son](https://user-images.githubusercontent.com/44261149/176970667-0cf34031-a706-449f-b0a2-b1a5daaa556d.png)
