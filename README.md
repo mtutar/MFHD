@@ -1,7 +1,7 @@
 # MFHD
 MFHD: A Multi-Featured Hand-Written Dataset
 
-MFHD is a publicly available Turkish handwriting dataset, collected from 20,000 individual participants, containing 4 different types of features (gender, age, education, and hobby). This dataset consists of a total of 1.360.000 images in 68 classes in 3 different types, including lowercase letters (29 classes), uppercase letters (29 classes), and digits (10 classes) in the Turkish alphabet.
+MFHD is a publicly available Turkish handwriting dataset, collected from 20,000 individual participants, containing 4 different types of features (gender, age, education, and hobby). This dataset consists of a total of 1.360.000 images in 68 classes in 3 different types, including lowercase letters (29 classes and 580000 images), uppercase letters (29 classes and 580000 images), and digits (10 classes and 200000 images) in the Turkish alphabet.
 
 Feature information such as age, gender, education, and hobby in the forms are kept in the CSV file named MFHD-Feature. The feature file consists of 20001 rows and 5 columns. The first line contains the label information, and the following lines contain the feature information of each form. The contents of the MFHD feature file are shown below.
 
@@ -41,3 +41,7 @@ MFHD-L (MFHD-Lower Case): It contains lowercase letters found in the MFHD datase
 MFHD-U (MFHD-Upper Case): It contains uppercase letters found in the MFHD dataset where the uppercase letters range from 'A' to 'Z' in the Turkish alphabet. Numbers from 1 to 29 are matched with the 29 uppercase letters in the order that it corresponds to the Turkish alphabet. For example; The letter A is labeled '1' and the letter Z is labeled '29'.
 
 MFHD-D (MFHD-Digits):It contains the digits found in the MFHD dataset. Each digit is given its numerical value as a label.
+
+MFHD-L, MFHD-U and MFHD-D datasets were used to determine the gender and educational status of the characters. Likewise, MFHD-LA, MFHD-UA, MFHD-DA and MFHD-LH, MFHD-UH, MFHD-DH sample sets were used to obtain age and hobby feature information, respectively. Characters consist of 2 classes (male and female) according to gender and 4 classes (primary-school, middle-school, high-school, and college+) according to education level. Similarly, there are 4 classes according to age group (5-11 to age, 12-19 to age, 20-30 to age, 31-65 to age) and 8 classes (book, TV, Internet, game, sports, music, painting, and travel) according to the hobbies. 
+
+While classifying according to gender and education level, 20000 images were used for each character, since the number of features was equal. However, since there was no equal distribution according to age group and hobby status, classification was made based on the smallest sample. As the smallest sample for the age group included 559 participants in the 31-65 class, 2236 images were used while for the hobby, 6128 images were used since the lowest participation was 766 in the painting class.
