@@ -27,3 +27,5 @@ Hobby: It consists of books, TV, internet, games, sports, music, pictures, and t
 Age information in our dataset was collected in 4 groups (between 5-11, 12-19, 20-30 and 31-65), taking into account the developmental stages of the individual. According to the age group of the participants; 6448 people are in the age range of 5-11, 9245 people are in the age range of 12-19, 3748 people are in the age range of 20-30 and 559 people are between 31-65. The distribution graph of the MFHD dataset by gender, education level, and age group is shown in below.
 
 ![mfhd-son](https://user-images.githubusercontent.com/44261149/176970667-0cf34031-a706-449f-b0a2-b1a5daaa556d.png)
+
+MFHD dataset consists of Latin letters that exist in the Turkish alphabet. The dataset consists of image sets classified in 3 different types (lowercase, uppercase, and digit) and 1 feature file. These classifications are stated below and these names were used in the experiments conducted in the article.
