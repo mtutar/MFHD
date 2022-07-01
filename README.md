@@ -29,3 +29,9 @@ Age information in our dataset was collected in 4 groups (between 5-11, 12-19, 2
 ![mfhd-son](https://user-images.githubusercontent.com/44261149/176970667-0cf34031-a706-449f-b0a2-b1a5daaa556d.png)
 
 MFHD dataset consists of Latin letters that exist in the Turkish alphabet. The dataset consists of image sets classified in 3 different types (lowercase, uppercase, and digit) and 1 feature file. These classifications are stated below and these names were used in the experiments conducted in the article.
+
+MFHD-L (MFHD-Lower Case): It contains lowercase letters found in the MFHD dataset where the lowercase letters range from 'a' to 'z' in the Turkish alphabet. Numbers from 1 to 29 are matched with the 29 lowercase letters in the order it corresponds to the Turkish alphabet. For example; The letter a is labeled '1' and the letter z is labeled '29'.
+
+MFHD-U (MFHD-Upper Case): It contains uppercase letters found in the MFHD dataset where the uppercase letters range from 'A' to 'Z' in the Turkish alphabet. Numbers from 1 to 29 are matched with the 29 uppercase letters in the order that it corresponds to the Turkish alphabet. For example; The letter A is labeled '1' and the letter Z is labeled '29'.
+
+MFHD-D (MFHD-Digits):It contains the digits found in the MFHD dataset. Each digit is given its numerical value as a label.
