@@ -11,3 +11,5 @@ Feature information such as age, gender, education, and hobby in the forms are k
             2,8,Male,Primary-School,Sport
             .
             20000,28,Female,College+,TV
+
+Labeling information contained in the MFHD-Feature file is explained below.
