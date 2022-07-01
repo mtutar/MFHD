@@ -30,7 +30,7 @@ During the experiments, a random sample was taken according to the smallest numb
 
 The distribution graph of the MFHD dataset by gender, education level, and age group is shown in below.
 
-![mfhd-son](https://user-images.githubusercontent.com/44261149/176970667-0cf34031-a706-449f-b0a2-b1a5daaa556d.png)
+![mfhd-son](https://github.com/mtutar/MFHD/blob/main/mfhd-son.png)
 
 MFHD dataset consists of Latin letters that exist in the Turkish alphabet. The dataset consists of image sets classified in 3 different types (lowercase, uppercase, and digit) and 1 feature file. These classifications are stated below and these names were used in the experiments conducted in the article.
 
