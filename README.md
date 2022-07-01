@@ -42,6 +42,8 @@ MFHD-U (MFHD-Upper Case): It contains uppercase letters found in the MFHD datase
 
 MFHD-D (MFHD-Digits):It contains the digits found in the MFHD dataset. Each digit is given its numerical value as a label.
 
+In the classification processes, \%80 training and \%20 testing rates were applied.
+
 MFHD-L, MFHD-U and MFHD-D datasets were used to determine the gender and educational status of the characters. Likewise, MFHD-LA, MFHD-UA, MFHD-DA and MFHD-LH, MFHD-UH, MFHD-DH sample sets were used to obtain age and hobby feature information, respectively. Characters consist of 2 classes (male and female) according to gender and 4 classes (primary-school, middle-school, high-school, and college+) according to education level. Similarly, there are 4 classes according to age group (5-11 to age, 12-19 to age, 20-30 to age, 31-65 to age) and 8 classes (book, TV, Internet, game, sports, music, painting, and travel) according to the hobbies. 
 
 While classifying according to gender and education level, 20000 images were used for each character, since the number of features was equal. However, since there was no equal distribution according to age group and hobby status, classification was made based on the smallest sample. As the smallest sample for the age group included 559 participants in the 31-65 class, 2236 images were used while for the hobby, 6128 images were used since the lowest participation was 766 in the painting class.
