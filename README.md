@@ -9,12 +9,6 @@ Age information in our dataset was collected in 4 groups (between 5-11, 12-19, 2
 
 During the experiments, a random sample was taken according to the smallest number of features in 20000 forms in order to ensure the equal distribution (Bias) situation in the age group and hobby situation. These sample datasets, for the age group, are named MFHD-LA, MFHD-UA, and MFHD-DA, respectively, according to lower case, upper case and digits. Likewise, sample datasets used for the hobby are named MFHD-LH, MFHD-UH, and MFHD-DH, respectively, with respect to lowercase, uppercase letters, and digits. These sample datasets, which were prepared according to age group and hobby status, were also shared.
 
-MFHD-L (MFHD-Lower Case): It contains lowercase letters found in the MFHD dataset where the lowercase letters range from 'a' to 'z' in the Turkish alphabet. Numbers from 1 to 29 are matched with the 29 lowercase letters in the order it corresponds to the Turkish alphabet. For example; The letter a is labeled '1' and the letter z is labeled '29'.
-
-MFHD-U (MFHD-Upper Case): It contains uppercase letters found in the MFHD dataset where the uppercase letters range from 'A' to 'Z' in the Turkish alphabet. Numbers from 1 to 29 are matched with the 29 uppercase letters in the order that it corresponds to the Turkish alphabet. For example; The letter A is labeled '1' and the letter Z is labeled '29'.
-
-MFHD-D (MFHD-Digits):It contains the digits found in the MFHD dataset. Each digit is given its numerical value as a label.
-
 In the classification processes, \%80 training and \%20 testing rates were applied.
 
 MFHD-L, MFHD-U and MFHD-D datasets were used to determine the gender and educational status of the characters. Likewise, MFHD-LA, MFHD-UA, MFHD-DA and MFHD-LH, MFHD-UH, MFHD-DH sample sets were used to obtain age and hobby feature information, respectively. Characters consist of 2 classes (male and female) according to gender and 4 classes (primary-school, middle-school, high-school, and college+) according to education level. Similarly, there are 4 classes according to age group (5-11 to age, 12-19 to age, 20-30 to age, 31-65 to age) and 8 classes (book, TV, Internet, game, sports, music, painting, and travel) according to the hobbies. 
