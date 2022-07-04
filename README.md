@@ -5,7 +5,7 @@ MFHD dataset consists of Latin letters that exist in the Turkish alphabet. MFHD 
 
 MFHD file structure consists of 4 parts. The first part contains MFHD-Feature.csv, the second part contains the MFHD-L cluster, the third part contains the MFHD-U cluster, and the fourth part contains the MFHD-D cluster.
 
-Age information in our dataset was collected in 4 groups (between 5-11, 12-19, 20-30 and 31-65). According to the age group of the participants; 6448 people are in the age range of 5-11, 9245 people are in the age range of 12-19, 3748 people are in the age range of 20-30 and 559 people are between 31-65.
+Our in Experiments, Age information in our dataset was collected in 4 groups (between 5-11, 12-19, 20-30 and 31-65). According to the age group of the participants; 6448 people are in the age range of 5-11, 9245 people are in the age range of 12-19, 3748 people are in the age range of 20-30 and 559 people are between 31-65.
 
 During the experiments, a random sample was taken according to the smallest number of features in 20000 forms in order to ensure the equal distribution (Bias) situation in the age group and hobby situation. These sample datasets, for the age group, are named MFHD-LA, MFHD-UA, and MFHD-DA, respectively, according to lower case, upper case and digits. Likewise, sample datasets used for the hobby are named MFHD-LH, MFHD-UH, and MFHD-DH, respectively, with respect to lowercase, uppercase letters, and digits. These sample datasets, which were prepared according to age group and hobby status, were also shared.
 
