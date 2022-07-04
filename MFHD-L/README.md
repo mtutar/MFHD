@@ -1,0 +1,1 @@
+MFHD-L (MFHD-Lower Case): It contains lowercase letters found in the MFHD dataset where the lowercase letters range from 'a' to 'z' in the Turkish alphabet. Numbers from 1 to 29 are matched with the 29 lowercase letters in the order it corresponds to the Turkish alphabet. For example; The letter a is labeled '1' and the letter z is labeled '29'.
