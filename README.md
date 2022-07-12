@@ -17,4 +17,4 @@ While classifying according to gender and education level, 20000 images were use
 
 The distribution graph of the MFHD dataset by gender, education level, and age group is shown in below.
 
-![mfhd-son](https://github.com/mtutar/MFHD/blob/main/mfhd-son.png)
+![mfhd-son](https://github.com/mtutar/MFHD/blob/main/mfhd-feature-structure.png)
