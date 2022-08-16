@@ -1,6 +1,8 @@
 # MFHD
 MFHD: A Multi-Featured Handwritten Dataset
 
+MFHD is a good and new dataset for people who want to try learning techniques and pattern recognition methods on real-world data while spending minimal efforts on preprocessing and formatting.
+
 MFHD dataset consists of Latin letters that exist in the Turkish alphabet. MFHD is a publicly available Turkish handwriting dataset, collected from 20,000 individual participants, containing 4 different types of features (gender, age, education, and hobby). This dataset consists of a total of 1.360.000 images in 68 classes in 3 different types, including lowercase letters (29 classes and 580000 images), uppercase letters (29 classes and 580000 images), and digits (10 classes and 200000 images) in the Turkish alphabet.
 
 MFHD file structure consists of 4 parts. The first part contains MFHD-Feature.csv, the second part contains the MFHD-L cluster, the third part contains the MFHD-U cluster, and the fourth part contains the MFHD-D cluster.
