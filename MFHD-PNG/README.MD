@@ -1,0 +1,1 @@
+It is the .png file format of the MFHD (MFHD-L, MFHD-U and MFHD-D) dataset.
