@@ -7,3 +7,5 @@ Total number of images : 580.000
 Total number of training images : 464.000
 
 Total number of testing images : 116.000
+
+It is the gzip file format of the MFHD-L (MFHD-Lower Case) dataset.
