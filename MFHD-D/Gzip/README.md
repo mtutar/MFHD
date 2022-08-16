@@ -1,0 +1,1 @@
+It is the gzip file format of the MFHD-L (MFHD-Lower Case) dataset.
