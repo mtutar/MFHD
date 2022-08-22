@@ -17,8 +17,10 @@ MFHD-L, MFHD-U and MFHD-D datasets were used to determine the gender and educati
 
 While classifying according to gender and education level, 20000 images were used for each character, since the number of features was equal. However, since there was no equal distribution according to age group and hobby status, classification was made based on the smallest sample. Since the lowest participation in the age group was with 559 participants in the 31-65 age group, 2236 images were used in the experiments. Similarly, since there were 766 people in the painting class with the lowest participation in the hobby feature, 6128 images were used in the experiments.
 
+Read the article for detailed information, experiment results and explanations about the dataset.
+
 The distribution graph of the MFHD dataset by gender, education level, and age group is shown in below.
 
 ![mfhd-son](https://github.com/mtutar/MFHD/blob/main/mfhd-feature-structure.png)
 
-Read the article for detailed information, experiment results and explanations about the dataset.
+
