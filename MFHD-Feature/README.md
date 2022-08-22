@@ -1,0 +1,20 @@
+Feature information such as age, gender, education, and hobby in the forms are kept in the CSV file named MFHD-Feature. The feature file consists of 20001 rows and 5 columns. The first line contains the label information, and the following lines contain the feature information of each form. The contents of the MFHD feature file are shown below.
+
+        MFHD-Feature.csv 
+            Form-id,Age,Gender,Education,Hobby 
+            1,8,Male,Elementary-School,Sport
+            2,8,Male,Elementary-School,Sport
+            .
+            20000,28,Female,College+,TV
+
+Labeling information contained in the MFHD-Feature file is explained below.
+
+Form-id: It consists of numbers from 1 to 20000 and it indicates the information of the participants who filled out the form.
+
+Age: It consists of numbers ranging from 5 to 64. It refers to the age information of the participant who filled out the form.
+
+Gender: It consists of male and female information. It refers to the gender information of the participant who filled out the form. The Distribution of the participants according to the gender is as the following: 10000 men and 10000 women. 
+
+Education: It consists of the elementary, middle, high school, and college information and indicates the educational status of the participant who filled out the form. In order to ensure an equal distribution of educational status, participants at the associate, undergraduate, graduate, and doctoral levels were labeled as "college+". The Distribution of the participants according to their educational status is as the following: 5000 elementary-schools, 5000 middle-schools, 5000 high-schools, and 5000 college+.
+
+Hobby: It consists of books, TV, internet, games, sports, music, pictures, and travel information. It expresses the hobby information of the participant who filled out the form. The Distribution of the participants according to the hobby information is as the following: 5268 books, 1893 TV, 4804 Internet, 1945 games, 2285 sports, 2179 music, 766 paintings, and 860 travels.
