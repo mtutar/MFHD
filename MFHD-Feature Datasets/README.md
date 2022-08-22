@@ -1,3 +1,5 @@
+Character datasets used in experiments to classify feature information from handwritten characters.
+
 Feature information such as age, gender, education, and hobby in the forms are kept in the CSV file named MFHD-Feature. The feature file consists of 20001 rows and 5 columns. The first line contains the label information, and the following lines contain the feature information of each form. The contents of the MFHD feature file are shown below.
 
         MFHD-Feature.csv 
