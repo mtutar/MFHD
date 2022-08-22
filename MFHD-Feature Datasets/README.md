@@ -1,22 +1,11 @@
 Character datasets used in experiments to classify feature information from handwritten characters.
 
-Feature information such as age, gender, education, and hobby in the forms are kept in the CSV file named MFHD-Feature. The feature file consists of 20001 rows and 5 columns. The first line contains the label information, and the following lines contain the feature information of each form. The contents of the MFHD feature file are shown below.
+Our in Experiments, Age information in our dataset was collected in 4 groups (between 5-11, 12-19, 20-30 and 31-65). According to the age group of the participants; 6448 people are in the age range of 5-11, 9245 people are in the age range of 12-19, 3748 people are in the age range of 20-30 and 559 people are between 31-65.
 
-        MFHD-Feature.csv 
-            Form-id,Age,Gender,Education,Hobby 
-            1,8,Male,Elementary-School,Sport
-            2,8,Male,Elementary-School,Sport
-            .
-            20000,28,Female,College+,TV
+During the experiments, a random sample was taken according to the smallest number of features in 20000 forms in order to ensure the equal distribution (Bias) situation in the age group and hobby situation. These sample datasets, for the age group, are named MFHD-LA, MFHD-UA, and MFHD-DA, respectively, according to lower case, upper case and digits. Likewise, sample datasets used for the hobby are named MFHD-LH, MFHD-UH, and MFHD-DH, respectively, with respect to lowercase, uppercase letters, and digits. These sample datasets, which were prepared according to age group and hobby status, were also shared.
 
-Labeling information contained in the MFHD-Feature file is explained below.
+In the classification processes, \%80 training and \%20 testing rates were applied.
 
-Form-id: It consists of numbers from 1 to 20000 and it indicates the information of the participants who filled out the form.
+MFHD-L, MFHD-U and MFHD-D datasets were used to determine the gender and educational status of the characters. Likewise, MFHD-LA, MFHD-UA, MFHD-DA and MFHD-LH, MFHD-UH, MFHD-DH sample sets were used to obtain age and hobby feature information, respectively. Characters consist of 2 classes (male and female) according to gender and 4 classes (elementary school, middle school, high school, and college+) according to education level. Similarly, there are 4 classes according to age group (5-11 to age, 12-19 to age, 20-30 to age, 31-65 to age) and 8 classes (book, TV, Internet, game, sports, music, painting, and travel) according to the hobbies. 
 
-Age: It consists of numbers ranging from 5 to 64. It refers to the age information of the participant who filled out the form.
-
-Gender: It consists of male and female information. It refers to the gender information of the participant who filled out the form. The Distribution of the participants according to the gender is as the following: 10000 men and 10000 women. 
-
-Education: It consists of the elementary, middle, high school, and college information and indicates the educational status of the participant who filled out the form. In order to ensure an equal distribution of educational status, participants at the associate, undergraduate, graduate, and doctoral levels were labeled as "college+". The Distribution of the participants according to their educational status is as the following: 5000 elementary-schools, 5000 middle-schools, 5000 high-schools, and 5000 college+.
-
-Hobby: It consists of books, TV, internet, games, sports, music, pictures, and travel information. It expresses the hobby information of the participant who filled out the form. The Distribution of the participants according to the hobby information is as the following: 5268 books, 1893 TV, 4804 Internet, 1945 games, 2285 sports, 2179 music, 766 paintings, and 860 travels.
+While classifying according to gender and education level, 20000 images were used for each character, since the number of features was equal. However, since there was no equal distribution according to age group and hobby status, classification was made based on the smallest sample. Since the lowest participation in the age group was with 559 participants in the 31-65 age group, 2236 images were used in the experiments. Similarly, since there were 766 people in the painting class with the lowest participation in the hobby feature, 6128 images were used in the experiments.
