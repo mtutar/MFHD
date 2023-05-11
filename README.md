@@ -21,8 +21,6 @@ Read the article for detailed information, experiment results and explanations a
 
 The distribution graph of the MFHD dataset by gender, education level, and age group is shown in below.
 
-![mfhd-son](https://github.com/mtutar/MFHD/blob/main/mfhd-feature-structure.png)
-
 
 For access to the full MFHD dataset and other commonly used subsets, you will need to agree to our terms of access.
 
