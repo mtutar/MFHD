@@ -1,25 +1,21 @@
 # MFHD
 MFHD: A Multi-Featured Handwritten Dataset
 
-MFHD is a good and new dataset for people who want to try learning techniques and pattern recognition methods on real-world data while spending minimal efforts on preprocessing and formatting.
+In this study, we are proposing two novel datasets (MFHD-D and MFHD-TR) that are used for handwritten character recognition as well as containing multi-featured information. Our first dataset (MFHD-D) consists of handwritten digits used in the Latin alphabet (ranges from 0 to 9, with ten classes), and the second one (MFHD-TR) is a collection of handwritten characters in the Turkish alphabet (formed by lowercase and uppercase characters, with twenty-nine classes in each group). With the widest offline data collection, these two datasets are prepared by using the 20,000 unique participants' filled forms that are equally varied by their gender (male, female) and education levels (elementary school, middle school, high school, and postsecondary). To the best of our knowledge, this is the first study that investigates the relationship between handwritten and gender/education levels. We ran machine learning and deep learning-based classification methods on MFHD-D, and compared the obtained results with the ones ran on benchmark datasets. The experiments show that the classification accuracy outperforms while using MFHD-D dataset over the ones that ran on benchmark datasets.
 
-MFHD dataset consists of Latin letters that exist in the Turkish alphabet. MFHD is a publicly available Turkish handwriting dataset, collected from 20,000 individual participants, containing 4 different types of features (gender, age, education, and hobby). This dataset consists of a total of 1.360.000 images in 68 classes in 3 different types, including lowercase letters (29 classes and 580000 images), uppercase letters (29 classes and 580000 images), and digits (10 classes and 200000 images) in the Turkish alphabet.
+The MFHD-D dataset contains digits from 0 to 9 with ten classes, and the MFHD-TR dataset contains Turkish letters divided into two groups: MFHD-TRU and MFHD-TRL for upper and lower case letters, each with twenty-nine classes. In total, the MFHD dataset consists of 1,360,000 images.
 
-MFHD file structure consists of 4 parts. The first part contains MFHD-Feature.csv, the second part contains the MFHD-L cluster, the third part contains the MFHD-U cluster, and the fourth part contains the MFHD-D cluster.
+MFHD dataset consists of Latin letters that exist in the Turkish alphabet. MFHD is a publicly available Turkish handwriting dataset, collected from 20,000 individual participants, containing 4 different types of features (gender, age, education, and hobby). This dataset consists of a total of 1,360,000 images in 68 classes in 3 different types, including lowercase letters (29 classes and 580,000 images), uppercase letters (29 classes and 580,000 images), and digits (10 classes and 200,000 images) in the Turkish alphabet.
 
-Our in Experiments, Age information in our dataset was collected in 4 groups (between 5-11, 12-19, 20-30 and 31-65). According to the age group of the participants; 6448 people are in the age range of 5-11, 9245 people are in the age range of 12-19, 3748 people are in the age range of 20-30 and 559 people are between 31-65.
-
-During the experiments, a random sample was taken according to the smallest number of features in 20000 forms in order to ensure the equal distribution (Bias) situation in the age group and hobby situation. These sample datasets, for the age group, are named MFHD-LA, MFHD-UA, and MFHD-DA, respectively, according to lower case, upper case and digits. Likewise, sample datasets used for the hobby are named MFHD-LH, MFHD-UH, and MFHD-DH, respectively, with respect to lowercase, uppercase letters, and digits. These sample datasets, which were prepared according to age group and hobby status, were also shared.
+MFHD file structure consists of 4 parts. The first part contains MFHD-Feature.csv, the second part contains the MFHD-TRL cluster, the third part contains the MFHD-TRU cluster, and the fourth part contains the MFHD-D cluster.
 
 In the classification processes, \%80 training and \%20 testing rates were applied.
 
-MFHD-L, MFHD-U and MFHD-D datasets were used to determine the gender and educational status of the characters. Likewise, MFHD-LA, MFHD-UA, MFHD-DA and MFHD-LH, MFHD-UH, MFHD-DH sample sets were used to obtain age and hobby feature information, respectively. Characters consist of 2 classes (male and female) according to gender and 4 classes (elementary school, middle school, high school, and college+) according to education level. Similarly, there are 4 classes according to age group (5-11 to age, 12-19 to age, 20-30 to age, 31-65 to age) and 8 classes (book, TV, Internet, game, sports, music, painting, and travel) according to the hobbies. 
-
-While classifying according to gender and education level, 20000 images were used for each character, since the number of features was equal. However, since there was no equal distribution according to age group and hobby status, classification was made based on the smallest sample. Since the lowest participation in the age group was with 559 participants in the 31-65 age group, 2236 images were used in the experiments. Similarly, since there were 766 people in the painting class with the lowest participation in the hobby feature, 6128 images were used in the experiments.
+MFHD-TRL, MFHD-TRU and MFHD-D datasets were used to determine the gender and educational status of the characters. Characters consist of 2 classes (male and female) according to gender and 4 classes (elementary school, middle school, high school, and postsecondary) according to education level.  
 
 Read the article for detailed information, experiment results and explanations about the dataset.
 
-The distribution graph of the MFHD dataset by gender, education level, and age group is shown in below.
+The distribution of the MFHD dataset by gender and education level is shown in below.
 
 ![mfhd-son](https://github.com/mtutar/MFHD/blob/main/mfhd-feature-structure.png)
 
