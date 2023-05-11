@@ -15,4 +15,4 @@ Gender: It refers to the information on the gender (male/female) of the particip
 
 Education: It consists of elementary, middle, high school, and postsecondary information and indicates the educational status of the participant who completed the form. Educational levels with college, undergraduate, graduate, and doctoral degrees are referred to as postsecondary*. The distribution of participants by their educational status is as follows: 5,000 elementary schools, 5,000 middle schools, 5,000 high schools, and 5,000 postsecondary level.
 
-* : https://www2.ed.gov/about/offices/list/ous/international/usnei/us/edlite-structure-us.html
+*: https://www2.ed.gov/about/offices/list/ous/international/usnei/us/edlite-structure-us.html
