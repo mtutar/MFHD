@@ -1,7 +1,5 @@
 Character datasets used in experiments to classify feature information from handwritten characters.
 
-In the classification processes, \%80 training and \%20 testing rates were applied.
+We used MFHD-TRL, MFHD-TRU, and MFHD-D datasets to determine the gender and educational status of the characters. The characters have two classes according to gender (male, female) and four classes according to education level (elementary school, middle school, high school, and postsecondary).
 
-MFHD-D, MFHD-TRL, and MFHD-TRU datasets were used to determine the gender and educational status of the characters. Characters consist of 2 classes (male and female) according to gender and 4 classes (elementary school, middle school, high school, and college+) according to education level.  
-
-While classifying according to gender and education level, 20000 images were used for each character, since the number of features was equal. 
+The characters have an equal number of features according to gender and education level. Thus, for gender and education level determination, 20,000 images were used for each character. During experiments, %80 training and %20 testing splitting was applied to those sample sets. 
