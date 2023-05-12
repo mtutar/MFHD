@@ -1,4 +1,4 @@
-We extracted features on gender and education level from each form using our software, later checked them manually for verification, and stored them in the CSV file MFHD-Features. The CSV file consists of 20,001 rows and three columns. The first row contains the feature titles, and the rest are the features of each form. The contents of the MFHD feature file are displayed below. 
+We extracted features on gender and education level from each form using our software, later checked them manually for verification, and stored them in the CSV file MFHD-Features. The CSV file consists of 20,001 rows and three columns. The first row contains the feature titles, and the rest are the features of each form. The content of the MFHD-Feature file is displayed below. 
 
         MFHD-Feature.csv 
             Form-id,Gender,Education 
