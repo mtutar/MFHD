@@ -1,16 +1,14 @@
 MFHD: A Multi-Featured Handwritten Dataset
 
-In this study, we are proposing two novel datasets (MFHD-D and MFHD-TR) that are used for handwritten character recognition as well as containing multi-featured information. Our first dataset (MFHD-D) consists of handwritten digits used in the Latin alphabet (ranges from 0 to 9, with ten classes), and the second one (MFHD-TR) is a collection of handwritten characters in the Turkish alphabet (formed by lowercase and uppercase characters, with twenty-nine classes in each group). With the widest offline data collection, these two datasets are prepared by using the 20,000 unique participants' filled forms that are equally varied by their gender (male, female) and education levels (elementary school, middle school, high school, and postsecondary). We ran machine learning and deep learning-based classification methods on MFHD-D, and compared the obtained results with the ones ran on benchmark datasets. 
+In this study, we are proposing two novel datasets (MFHD-D and MFHD-TR) that are used for handwritten character recognition as well as containing multi-featured information. Our first dataset (MFHD-D) consists of handwritten digits used in the Latin alphabet (ranges from 0 to 9, with ten classes), and the second one (MFHD-TR) is a collection of handwritten characters in the Turkish alphabet (formed by lowercase and uppercase characters, with twenty-nine classes in each group). With the widest offline data collection, these two datasets are prepared by using the 20,000 unique participants' filled forms that are equally varied by their gender (male, female) and education levels (elementary school, middle school, high school, and postsecondary). 
 
 The MFHD-D dataset contains digits from 0 to 9 with ten classes, and the MFHD-TR dataset contains Turkish letters divided into two groups: MFHD-TRU and MFHD-TRL for upper and lower case letters, each with twenty-nine classes. In total, the MFHD dataset consists of 1,360,000 images.
 
-MFHD dataset consists of Latin letters that exist in the Turkish alphabet. MFHD is a publicly available Turkish handwriting dataset, collected from 20,000 individual participants, containing 2 different types of features (gender and education). This dataset consists of a total of 1,360,000 images in 68 classes in 3 different types, including lowercase letters (29 classes and 580,000 images), uppercase letters (29 classes and 580,000 images), and digits (10 classes and 200,000 images) in the Turkish alphabet.
+MFHD-TRL, MFHD-TRU and MFHD-D datasets were used to determine the gender and educational status of the characters. Characters consist of 2 classes (male and female) according to gender and 4 classes (elementary school, middle school, high school, and postsecondary) according to education level.  
 
-MFHD file structure consists of 4 parts. The first part contains MFHD-Feature.csv, the second part contains the MFHD-TRL cluster, the third part contains the MFHD-TRU cluster, and the fourth part contains the MFHD-D cluster.
+MFHD file structure consists of 4 parts. The first part contains MFHD-Feature.csv, the second part contains the MFHD-D cluster, the third part contains the MFHD-TRL cluster, and the fourth part contains the MFHD-TRU cluster.
 
 In the classification processes, \%80 training and \%20 testing rates were applied.
-
-MFHD-TRL, MFHD-TRU and MFHD-D datasets were used to determine the gender and educational status of the characters. Characters consist of 2 classes (male and female) according to gender and 4 classes (elementary school, middle school, high school, and postsecondary) according to education level.  
 
 Read the article for detailed information, experiment results and explanations about the dataset.
 
