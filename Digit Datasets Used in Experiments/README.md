@@ -6,7 +6,8 @@ https://www.sciencedirect.com/science/article/pii/S2214579620300502
 
 MNIST Dataset
 
-1998'de NIST \cite{grother1995nist} veritabınında bulunan 10,000 test görüntü alt kümesi (SD-1'den 5,000 ve SD-3'ten 5,000) ve 60,000 eğitim görüntü kümesi (SD-3) kullanılarak yalnızca rakamlardan oluşturulan veritabanı, Değiştirilmiş NIST veya MNIST veri kümesi olarak adlandırılmıştır. Deneylerimizde MNIST veri kümesi aynı şekilde kullanılmıştır. 
+1998'de NIST \cite{grother1995nist} veritabınında bulunan 10,000 test görüntü alt kümesi (SD-1'den 5,000 ve SD-3'ten 5,000) ve 60,000 eğitim görüntü kümesi (SD-3) kullanılarak yalnızca rakamlardan oluşturulan veritabanı, Değiştirilmiş NIST veya MNIST veri kümesi olarak adlandırılmıştır. Deneylerimizde MNIST veri kümesi aynı şekilde kullanılmıştır. ,
+
 https://ieeexplore.ieee.org/abstract/document/726791
 
 USPS Database
