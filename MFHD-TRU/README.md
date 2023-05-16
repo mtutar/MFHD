@@ -2,10 +2,10 @@ MFHD-U (MFHD-Upper Case): It contains uppercase letters found in the MFHD datase
 
 In the classification processes, %80 training and %20 testing rates were applied.
 
-Total number of images : 580.000
-
 Total number of training images : 464.000
 
 Total number of testing images : 116.000
+
+Total number of images : 580.000
 
 It is the gzip file format of the MFHD-U (MFHD-Upper Case) dataset.
