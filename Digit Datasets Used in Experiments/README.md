@@ -6,7 +6,7 @@ https://www.sciencedirect.com/science/article/pii/S2214579620300502
 
 MNIST Dataset
 
-1998'de NIST veritabınında bulunan 10,000 test görüntü alt kümesi (SD-1'den 5,000 ve SD-3'ten 5,000) ve 60,000 eğitim görüntü kümesi (SD-3) kullanılarak yalnızca rakamlardan oluşturulan veritabanı, Değiştirilmiş NIST veya MNIST veri kümesi olarak adlandırılmıştır. Deneylerimizde MNIST veri kümesi aynı şekilde kullanılmıştır.
+The modified NIST (MNIST) dataset consists of a subset of the NIST dataset, which includes 60,000 training images (from SD-3 part) and 10,000 test images (5,000 from SD-1 and 5,000 from SD-3 part). The original two-level images are normalized to a 20x20 pixel field while maintaining the aspect ratio, which later has gray levels due to the anti-aliasing technique (image interpolation). The normalized image center is calculated and placed in the center of a 28x28 field. The MNIST dataset has become a reference dataset for handwritten digit recognition studies. In our experiments, we used the MNIST dataset in the same way.
 
 https://ieeexplore.ieee.org/abstract/document/726791
 
