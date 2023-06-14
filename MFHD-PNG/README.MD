@@ -1,4 +1,4 @@
-It is the .png file format of the MFHD (MFHD-D, MFHD-TRL, and MFHD-TRU) dataset.
+It is the .png file format (with a size of 28x28 pixels) of the MFHD (MFHD-D, MFHD-TRL, and MFHD-TRU) dataset.
 
 MFHD-D (MFHD-Digits): It contains digits from the MFHD dataset and ranges from 0 to 9.
 
