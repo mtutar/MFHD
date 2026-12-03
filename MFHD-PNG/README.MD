@@ -12,4 +12,4 @@ MFHD-TRU (MFHD-TR-Upper Case): It contains lowercase letters from the MFHD datas
 
 Total number of images : 580.000
 
-Information: Due to the large file size of the MFHD_D, MFHD-TRL and MFHD-TRU datasets, they were shared in parts.
+Information: Due to the large file size of the MFHD-D, MFHD-TRL and MFHD-TRU datasets, they were shared in parts.
