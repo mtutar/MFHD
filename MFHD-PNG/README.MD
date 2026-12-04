@@ -14,4 +14,4 @@ Total number of images : 580.000
 
 Information: Due to the large file size of the MFHD-D (4 parts), MFHD-TRL (11 parts) and MFHD-TRU (12 parts) datasets, they were shared in parts.
 
-https://drive.google.com/file/d/1CeambqKyrUl7_lFc2W_O97hTbd9rdS6X/view?usp=drive_link
+Click to download the MFHD-D dataset as a single file.
