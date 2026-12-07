@@ -78,19 +78,19 @@ The MFHD repository is organized into four main components:
 
 1. **MFHD-Feature.csv**
 
-Contains the metadata and demographic information associated with the handwriting samples.
+      Contains the metadata and demographic information associated with the handwriting samples.
 
 2. **MFHD-D**
 
-Contains handwritten digit images from 0 to 9.
+      Contains handwritten digit images from 0 to 9.
 
 3. **MFHD-TRL**
 
-Contains handwritten lowercase Turkish character images.
+      Contains handwritten lowercase Turkish character images.
 
 4. **MFHD-TRU**
 
-Contains handwritten uppercase Turkish character images.
+      Contains handwritten uppercase Turkish character images.
 
 The relationship between the handwriting samples and their associated demographic attributes is illustrated below.
 
