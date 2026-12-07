@@ -15,3 +15,4 @@ USPS Database
 The USPS database consists of cropped images of handwritten zip codes. The grayscale images are 16x16 pixels, and we normalized them to 28x28 pixels to compare the results obtained with the MNIST and MHFD-D datasets. The dataset includes 9,298 images, divided into 7,291 for training and 2,007 for testing.
 
 read more... https://ieeexplore.ieee.org/abstract/document/291440
+
