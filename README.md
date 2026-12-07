@@ -148,19 +148,19 @@ If you use the MFHD dataset in your research, publication, thesis, report, proje
 
 @misc{tutar2026MFHD,
 
-      title={Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis}, 
+title={Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis}, 
+
+author={Mehmet Tutar and Serdar Ciftci},
       
-      author={Mehmet Tutar and Serdar Ciftci},
+year={2026},
       
-      year={2026},
+eprint={2612.07856},
       
-      eprint={2612.07856},
+archivePrefix={arXiv},
       
-      archivePrefix={arXiv},
+primaryClass={cs.CV},
       
-      primaryClass={cs.CV},
-      
-      url={https://arxiv.org/abs/2612.07856},     
+url={https://arxiv.org/abs/2612.07856},     
 }
 
 
