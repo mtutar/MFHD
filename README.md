@@ -8,34 +8,36 @@ MFHD consists of two main datasets:
 
 * **MFHD-D:** Handwritten digits from 0 to 9.
 
-      * MFHD-TR: Handwritten uppercase and lowercase characters from the Turkish alphabet.
+* **MFHD-TR:** Handwritten uppercase and lowercase characters from the Turkish alphabet.
 
 MFHD-TR is further divided into:
 
-      * MFHD-TRU: Uppercase Turkish characters.
+* **MFHD-TRU:** Uppercase Turkish characters.
 
-      * MFHD-TRL: Lowercase Turkish characters.
+* **MFHD-TRL:* Lowercase Turkish characters.
 
-Dataset Overview
-MFHD-D
-MFHD-D contains 200,000 handwritten digit images collected from 20,000 individuals.
+**Dataset Overview**
+
+**MFHD-D**
+MFHD-D contains **200,000 handwritten digit images** collected from 20,000 individuals.
 
 Each participant contributed handwritten samples of all ten digits. In addition to digit labels, the dataset provides demographic information that enables research on predicting attributes of the writer from individual handwritten digits.
 
-MFHD-TR
-MFHD-TR contains 1,160,000 handwritten Turkish character images and is divided into two subsets:
+**MFHD-TR**
+MFHD-TR contains **1,160,000 handwritten Turkish character images** and is divided into two subsets:
 
-      * MFHD-TRU: 580,000 uppercase character images.
+* **MFHD-TRU:** 580,000 uppercase character images.
 
-      * MFHD-TRL: 580,000 lowercase character images.
+* **MFHD-TRL:** 580,000 lowercase character images.
 
-Each subset contains the 29 letters of the Turkish alphabet.
+Each subset contains the **29 letters of the Turkish alphabet**.
 
 Together, MFHD-D and MFHD-TR contain:
 
-1,360,000 handwritten images from 20,000 unique individuals.
+**1,360,000 handwritten images from 20,000 unique individuals.**
 
-Demographic Attributes
+**Demographic Attributes**
+
 A distinguishing feature of MFHD is the demographic information associated with the handwriting samples.
 
 The dataset is balanced with respect to gender:
