@@ -14,7 +14,7 @@ MFHD-TR is further divided into:
 
 * **MFHD-TRU:** Uppercase Turkish characters.
 
-* **MFHD-TRL:* Lowercase Turkish characters.
+* **MFHD-TRL:** Lowercase Turkish characters.
 
 **Dataset Overview**
 
@@ -40,31 +40,31 @@ Together, MFHD-D and MFHD-TR contain:
 
 A distinguishing feature of MFHD is the demographic information associated with the handwriting samples.
 
-The dataset is balanced with respect to gender:
+The dataset is balanced with respect to **gender**:
 
-      * 10,000 female participants
+* 10,000 female participants
 
-      * 10,000 male participants
+* 10,000 male participants
 
-Participants are also equally distributed across four educational levels:
+Participants are also equally distributed across four **educational levels**:
 
-      * Elementary school
+* Elementary school
 
-      * Middle school
+* Middle school
 
-      * High school
+* High school
 
-      * Postsecondary education
+* Postsecondary education
 
-Each educational group contains 5,000 participants.
+Each educational group contains **5,000 participants**.
 
 These annotations enable MFHD to support not only conventional handwriting recognition tasks but also research investigating whether demographic attributes of a writer can be inferred from handwriting patterns.
 
 The demographic classification tasks can therefore be formulated as:
 
-      * Gender classification: 2 classes
+* **Gender classification:** 2 classes
 
-      * Education-level classification: 4 classes
+* **Education-level classification:** 4 classes
 
 This structure makes MFHD suitable for research in handwriting analysis, computer vision, pattern recognition, biometrics, forensics, demographic attribute analysis, and related machine learning applications.
 
