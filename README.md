@@ -39,6 +39,7 @@ Together, MFHD-D and MFHD-TR contain:
 
 **1,360,000 handwritten images from 20,000 unique individuals.**
 
+
 **Demographic Attributes**
 
 A distinguishing feature of MFHD is the demographic information associated with the handwriting samples.
