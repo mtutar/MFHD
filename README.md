@@ -1,4 +1,4 @@
-MFHD: A Multi-Featured Handwritten Dataset
+**MFHD: A Multi-Featured Handwritten Dataset**
 
 MFHD (Multi-Featured Handwritten Dataset) is a large-scale handwriting dataset designed to support research beyond conventional handwritten character recognition. In addition to character and digit recognition, MFHD enables the investigation of demographic attributes associated with handwriting, particularly gender and educational background.
 
