@@ -9,3 +9,4 @@ Total number of testing images : 116.000
 Total number of images : 580.000
 
 It is the gzip file format of the MFHD-TRU (train and test) dataset.
+
