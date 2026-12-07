@@ -6,7 +6,7 @@ The dataset was collected from 20,000 unique participants and contains a total o
 
 MFHD consists of two main datasets:
 
-      **MFHD-D:** Handwritten digits from 0 to 9.
+* **MFHD-D:** Handwritten digits from 0 to 9.
 
       * MFHD-TR: Handwritten uppercase and lowercase characters from the Turkish alphabet.
 
