@@ -28,5 +28,3 @@ Terms of access:
 4. If Researcher is employed by a for-profit, commercial entity, Researcher's employer shall also be bound by these terms and conditions, and Researcher hereby represents that he or she is fully authorized to enter into this agreement on behalf of such employer.
 5. Mehmet TUTAR reserve the right to terminate Researcher's access to the Dataset at any time.
 6. The law of the Republic of Turkey shall apply to all disputes under this agreement.
-
-
