@@ -156,6 +156,7 @@ If you use the MFHD dataset in your research, publication, thesis, report, proje
 }
 
 **4. Redistribution**
+
 Users should not redistribute modified, repackaged, or derivative versions of MFHD in a manner that could create confusion regarding the original source, authorship, or official version of the dataset.
 
 When providing others with access to MFHD, we recommend linking directly to the official repository:
@@ -164,18 +165,21 @@ https://github.com/mtutar/MFHD
 
 
 **5. User Responsibility**
+
 Users are responsible for ensuring that their use of MFHD complies with all applicable laws, regulations, ethical requirements, and institutional policies.
 
 Users assume full responsibility for how the dataset and any models, analyses, or applications derived from it are used.
 
 
 **6. Disclaimer**
+
 MFHD is provided **"as is"**, without warranties of any kind, either express or implied.
 
 The dataset authors shall not be held responsible for any claims, damages, losses, or liabilities arising from the use, misuse, or inability to use the dataset.
 
 
 **7. Governing Law**
+
 These terms of use shall be governed by and interpreted in accordance with the laws of the **Republic of Türkiye.**
 
 Commercial Licensing and Inquiries
