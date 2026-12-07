@@ -76,3 +76,8 @@ For **commercial use, commercial licensing, or other uses not covered by the ter
 For comprehensive information about MFHD, including the data collection procedure, dataset characteristics, experimental methodology, benchmark models, results, and analyses, please refer to:
 
 **Mehmet Tutar and Serdar Ciftci**
+**“Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis”**
+arXiv, 2026.
+
+https://arxiv.org/abs/2612.07856
+
