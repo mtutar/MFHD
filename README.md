@@ -182,7 +182,9 @@ The dataset authors shall not be held responsible for any claims, damages, losse
 
 These terms of use shall be governed by and interpreted in accordance with the laws of the **Republic of Türkiye.**
 
-Commercial Licensing and Inquiries
+
+**Commercial Licensing and Inquiries**
+
 MFHD is freely available for academic, scientific, and educational use.
 
 For **commercial use, commercial licensing, or other uses not covered by the terms above**, please contact the dataset authors to discuss the intended application and obtain prior written permission.
