@@ -20,7 +20,7 @@ The distribution of the MFHD dataset by gender and education level is shown in b
 For access to the full MFHD dataset and other commonly used subsets, you will need to agree to our terms of access.
 
 Terms of access:
-[RESEARCHER_FULLNAME] (the "Researcher") has requested permission to use the MFHD dataset (the "Dataset"). In exchange for such permission, Researcher hereby agrees to the following terms and conditions:
+By downloading the MFHD dataset (the "Dataset"), the Researcher has requested permission to use it. In exchange for such permission, the Researcher agrees to the following terms and conditions:
 
 1. Researcher shall use the Dataset only for non-commercial research and educational purposes. 
 2. Researcher accepts full responsibility for his or her use of the Dataset. 
