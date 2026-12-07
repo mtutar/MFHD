@@ -16,7 +16,6 @@ MFHD-TR is further divided into:
 
 * **MFHD-TRL:** Lowercase Turkish characters.
 
-
 **Dataset Overview**
 
 **MFHD-D**
