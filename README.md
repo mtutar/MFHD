@@ -16,14 +16,17 @@ MFHD-TR is further divided into:
 
 * **MFHD-TRL:** Lowercase Turkish characters.
 
+
 **Dataset Overview**
 
 **MFHD-D**
+
 MFHD-D contains **200,000 handwritten digit images** collected from 20,000 individuals.
 
 Each participant contributed handwritten samples of all ten digits. In addition to digit labels, the dataset provides demographic information that enables research on predicting attributes of the writer from individual handwritten digits.
 
 **MFHD-TR**
+
 MFHD-TR contains **1,160,000 handwritten Turkish character images** and is divided into two subsets:
 
 * **MFHD-TRU:** 580,000 uppercase character images.
