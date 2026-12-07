@@ -5,15 +5,15 @@ The dataset was collected from 20,000 unique participants and contains a total o
 
 MFHD consists of two main datasets:
 
-MFHD-D: Handwritten digits from 0 to 9.
+      * MFHD-D: Handwritten digits from 0 to 9.
 
-MFHD-TR: Handwritten uppercase and lowercase characters from the Turkish alphabet.
+      * MFHD-TR: Handwritten uppercase and lowercase characters from the Turkish alphabet.
 
 MFHD-TR is further divided into:
 
-MFHD-TRU: Uppercase Turkish characters.
+      * MFHD-TRU: Uppercase Turkish characters.
 
-MFHD-TRL: Lowercase Turkish characters.
+      * MFHD-TRL: Lowercase Turkish characters.
 
 Dataset Overview
 MFHD-D
@@ -24,9 +24,9 @@ Each participant contributed handwritten samples of all ten digits. In addition 
 MFHD-TR
 MFHD-TR contains 1,160,000 handwritten Turkish character images and is divided into two subsets:
 
-MFHD-TRU: 580,000 uppercase character images.
+      * MFHD-TRU: 580,000 uppercase character images.
 
-MFHD-TRL: 580,000 lowercase character images.
+      * MFHD-TRL: 580,000 lowercase character images.
 
 Each subset contains the 29 letters of the Turkish alphabet.
 
@@ -39,19 +39,19 @@ A distinguishing feature of MFHD is the demographic information associated with 
 
 The dataset is balanced with respect to gender:
 
-10,000 female participants
+      * 10,000 female participants
 
-10,000 male participants
+      * 10,000 male participants
 
 Participants are also equally distributed across four educational levels:
 
-Elementary school
+      * Elementary school
 
-Middle school
+      * Middle school
 
-High school
+      * High school
 
-Postsecondary education
+      * Postsecondary education
 
 Each educational group contains 5,000 participants.
 
@@ -59,25 +59,25 @@ These annotations enable MFHD to support not only conventional handwriting recog
 
 The demographic classification tasks can therefore be formulated as:
 
-Gender classification: 2 classes
+      * Gender classification: 2 classes
 
-Education-level classification: 4 classes
+      * Education-level classification: 4 classes
 
 This structure makes MFHD suitable for research in handwriting analysis, computer vision, pattern recognition, biometrics, forensics, demographic attribute analysis, and related machine learning applications.
 
 Dataset Structure
 The MFHD repository is organized into four main components:
 
-MFHD-Feature.csv
+1. MFHD-Feature.csv
 Contains the metadata and demographic information associated with the handwriting samples.
 
-MFHD-D
+2. MFHD-D
 Contains handwritten digit images from 0 to 9.
 
-MFHD-TRL
+3. MFHD-TRL
 Contains handwritten lowercase Turkish character images.
 
-MFHD-TRU
+4. MFHD-TRU
 Contains handwritten uppercase Turkish character images.
 
 The relationship between the handwriting samples and their associated demographic attributes is illustrated below.
@@ -85,9 +85,9 @@ The relationship between the handwriting samples and their associated demographi
 Experimental Protocol
 In the experiments reported in the accompanying paper, the datasets were divided into:
 
-80% training data
+      * 80% training data
 
-20% testing data
+      * 20% testing data
 
 Several state-of-the-art deep learning architectures were evaluated for handwriting recognition and demographic attribute analysis.
 
@@ -131,6 +131,7 @@ Paper: https://arxiv.org/abs/2612.07856
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2612.07856}, 
 }
+
 4. Redistribution
 Users should not redistribute modified, repackaged, or derivative versions of MFHD in a manner that could create confusion regarding the original source, authorship, or official version of the dataset.
 
