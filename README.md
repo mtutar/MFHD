@@ -71,29 +71,32 @@ The demographic classification tasks can therefore be formulated as:
 
 This structure makes MFHD suitable for research in handwriting analysis, computer vision, pattern recognition, biometrics, forensics, demographic attribute analysis, and related machine learning applications.
 
-Dataset Structure
+
+**Dataset Structure**
+
 The MFHD repository is organized into four main components:
 
-1. MFHD-Feature.csv
+1. **MFHD-Feature.csv**
 Contains the metadata and demographic information associated with the handwriting samples.
 
-2. MFHD-D
+2. **MFHD-D**
 Contains handwritten digit images from 0 to 9.
 
-3. MFHD-TRL
+3. **MFHD-TRL**
 Contains handwritten lowercase Turkish character images.
 
-4. MFHD-TRU
+4. **MFHD-TRU**
 Contains handwritten uppercase Turkish character images.
 
 The relationship between the handwriting samples and their associated demographic attributes is illustrated below.
 
-Experimental Protocol
+**Experimental Protocol**
+
 In the experiments reported in the accompanying paper, the datasets were divided into:
 
-      * 80% training data
+* **80% training data**
 
-      * 20% testing data
+* **20% testing data**
 
 Several state-of-the-art deep learning architectures were evaluated for handwriting recognition and demographic attribute analysis.
 
